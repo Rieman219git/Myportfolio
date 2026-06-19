@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indrani Halder | Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <style>/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    overflow-x:hidden;
+    line-height:1.7;
+}
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#06b6d4;
+    border-radius:20px;
+}
+
+/* =========================
+   PARTICLE BACKGROUND
+========================= */
+
+.particles{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    background:
+    radial-gradient(circle at 20% 30%, rgba(6,182,212,.18), transparent 30%),
+    radial-gradient(circle at 80% 20%, rgba(14,165,233,.15), transparent 25%),
+    radial-gradient(circle at 50% 80%, rgba(59,130,246,.12), transparent 25%);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+    backdrop-filter:blur(12px);
+    background:rgba(15,23,42,.75);
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 30px;
+}
+
+.logo{
+    font-size:1.7rem;
+    font-weight:700;
+    color:#06b6d4;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#06b6d4;
+}
+
+.menu-btn{
+    display:none;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+    padding:120px 30px;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h3{
+    font-size:1.3rem;
+    color:#94a3b8;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    font-weight:800;
+    margin:10px 0;
+}
+
+.hero-content h2{
+    color:#06b6d4;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    max-width:600px;
+    color:#cbd5e1;
+}
+
+.hero-buttons{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:50px;
+    transition:.3s;
+    display:inline-block;
+    font-weight:600;
+}
+
+.primary-btn{
+    background:#06b6d4;
+    color:#fff;
+}
+
+.primary-btn:hover{
+    transform:translateY(-3px);
+}
+
+.secondary-btn{
+    border:2px solid #06b6d4;
+    color:#06b6d4;
+}
+
+.secondary-btn:hover{
+    background:#06b6d4;
+    color:white;
+}
+
+/* =========================
+   PROFILE CARD
+========================= */
+
+.profile-card{
+    width:320px;
+    height:320px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:30px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    animation:float 4s ease-in-out infinite;
+}
+
+.profile-circle{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:#06b6d4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:3rem;
+    font-weight:bold;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:100px 30px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#06b6d4;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.glass-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:35px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,.05);
+    transition:.4s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(6,182,212,.2);
+}
+
+.skill-card i{
+    font-size:3rem;
+    color:#06b6d4;
+    margin-bottom:15px;
+}
+
+/* =========================
+   EDUCATION TIMELINE
+========================= */
+
+.timeline{
+    position:relative;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    width:3px;
+    height:100%;
+    background:#06b6d4;
+}
+
+.timeline-item{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-content{
+    background:rgba(255,255,255,.05);
+    padding:25px;
+    border-radius:15px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:rgba(255,255,255,.05);
+    padding:25px;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(6,182,212,.2);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.contact-box{
+    margin-bottom:20px;
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.contact-box i{
+    color:#06b6d4;
+    font-size:1.2rem;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    background:rgba(255,255,255,.05);
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    color:white;
+    outline:none;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0b1220;
+    color:#94a3b8;
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .timeline::before{
+        left:20px;
+    }
+
+    .timeline-item{
+        width:100%;
+        left:0 !important;
+        padding-left:50px;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+}
+
+@media(max-width:600px){
+
+    .hero-content h1{
+        font-size:2.3rem;
+    }
+
+    .profile-card{
+        width:250px;
+        height:250px;
+    }
+
+    .profile-circle{
+        width:140px;
+        height:140px;
+        font-size:2.2rem;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+    <!-- Background Animation -->
+    <div class="particles"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Indrani.</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Indrani Halder</h1>
+
+            <h2>
+                <span class="typing-text"></span>
+            </h2>
+
+            <p>
+                Passionate about continuous growth, learning new technologies,
+                and building a professional future through dedication and persistence.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="profile-card">
+
+                <div class="profile-circle">
+                    IH
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="glass-card">
+
+            <p>
+                Hi, I'm Indrani. Just want to be professional.
+                Always pushing myself to be my best version.
+            </p>
+
+            <p>
+                I am currently pursuing COPA
+                (Computer Operator and Programming Assistant)
+                at Government ITI Hingalganj (P.T.P).
+            </p>
+
+            <p>
+                I enjoy learning new technologies,
+                improving my technical skills,
+                and exploring opportunities that help me grow professionally.
+            </p>
+
+            <p>
+                My goal is to build a successful career
+                and continuously develop myself both personally and professionally.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming Language</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>HTML</h3>
+                <p>Frontend Development</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Styling & UI Design</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-globe"></i>
+                <h3>Web Development</h3>
+                <p>Basic Web Technologies</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-laptop"></i>
+                <h3>Computer Skills</h3>
+                <p>Basic Technical Knowledge</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Database Basics</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>COPA</h3>
+                    <p>Government ITI Hingalganj (P.T.P)</p>
+                    <span>Currently Pursuing</span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Graduation</h3>
+                    <p>West Bengal State University (WBSU)</p>
+                    <span>Completed</span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Higher Secondary</h3>
+                    <p>Passed in 2021</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Project 01</h3>
+                <p>Project details will be updated.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 02</h3>
+                <p>Project details will be updated.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 03</h3>
+                <p>Project details will be updated.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Certifications -->
+    <section class="section">
+
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="glass-card">
+            <p>Certification details will be updated.</p>
+        </div>
+
+    </section>
+
+    <!-- Achievements -->
+    <section class="section">
+
+        <h2 class="section-title">Achievements</h2>
+
+        <div class="glass-card">
+            <p>Achievement details will be updated.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <div class="contact-box">
+                    <i class="fas fa-envelope"></i>
+                    <span>halderindrani219@gmail.com</span>
+                </div>
+
+                <div class="contact-box">
+                    <i class="fas fa-phone"></i>
+                    <span>9907962920</span>
+                </div>
+
+                <div class="contact-box">
+                    <i class="fas fa-location-dot"></i>
+                    <span>West Bengal, India</span>
+                </div>
+
+            </div>
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Your Name">
+
+                <input type="email" placeholder="Your Email">
+
+                <textarea rows="5"
+                    placeholder="Your Message"></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Indrani Halder | Always a Learner
+        </p>
+
+    </footer>
+
+    <script>
+
+const typingText = document.querySelector(".typing-text");
+
+const words = [
+    "Always a Learner",
+    "COPA Student",
+    "Python Enthusiast",
+    "Future Professional"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function typeEffect() {
+
+    const currentWord = words[wordIndex];
+
+    if (!isDeleting) {
+
+        typingText.textContent =
+            currentWord.substring(0, charIndex + 1);
+
+        charIndex++;
+
+        if (charIndex === currentWord.length) {
+
+            isDeleting = true;
+
+            setTimeout(typeEffect, 1500);
+            return;
+        }
+
+    } else {
+
+        typingText.textContent =
+            currentWord.substring(0, charIndex - 1);
+
+        charIndex--;
+
+        if (charIndex === 0) {
+
+            isDeleting = false;
+            wordIndex++;
+
+            if (wordIndex >= words.length) {
+                wordIndex = 0;
+            }
+        }
+    }
+
+    setTimeout(typeEffect, isDeleting ? 60 : 120);
+}
+
+typeEffect();
+
+/* ==========================
+   SCROLL REVEAL ANIMATION
+========================== */
+
+const hiddenElements = document.querySelectorAll(
+    ".section, .skill-card, .project-card, .glass-card, .timeline-item"
+);
+
+hiddenElements.forEach((el) => {
+    el.classList.add("hidden");
+});
+
+const observer = new IntersectionObserver(
+    (entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+hiddenElements.forEach((el) => {
+    observer.observe(el);
+});
+
+/* ==========================
+   MOBILE MENU
+========================== */
+
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+
+    if (navLinks.style.display === "flex") {
+
+        navLinks.style.display = "none";
+
+    } else {
+
+        navLinks.style.display = "flex";
+        navLinks.style.flexDirection = "column";
+        navLinks.style.position = "absolute";
+        navLinks.style.top = "80px";
+        navLinks.style.right = "20px";
+        navLinks.style.padding = "20px";
+        navLinks.style.borderRadius = "15px";
+        navLinks.style.background =
+            "rgba(15,23,42,0.95)";
+    }
+
+});
+
+/* ==========================
+   ACTIVE NAV LINK
+========================== */
+
+const sections = document.querySelectorAll("section");
+const navItems = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach((section) => {
+
+        const sectionTop = section.offsetTop - 150;
+
+        if (pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navItems.forEach((link) => {
+
+        link.classList.remove("active");
+
+        if (
+            link.getAttribute("href") ===
+            `#${current}`
+        ) {
+            link.classList.add("active");
+        }
+    });
+});
+
+/* ==========================
+   SMOOTH BUTTON EFFECT
+========================== */
+
+const buttons = document.querySelectorAll(".btn");
+
+buttons.forEach((button) => {
+
+    button.addEventListener("mouseenter", () => {
+
+        button.style.transform =
+            "translateY(-4px) scale(1.03)";
+
+    });
+
+    button.addEventListener("mouseleave", () => {
+
+        button.style.transform =
+            "translateY(0px) scale(1)";
+    });
+
+});
+
+/* ==========================
+   CONTACT FORM
+========================== */
+
+const contactForm =
+    document.querySelector(".contact-form");
+
+contactForm.addEventListener("submit", (e) => {
+
+    e.preventDefault();
+
+    alert(
+        "Thank you! Your message has been received."
+    );
+
+    contactForm.reset();
+
+});
+
+/* ==========================
+   NAVBAR BACKGROUND ON SCROLL
+========================== */
+
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 50) {
+
+        header.style.background =
+            "rgba(15,23,42,0.95)";
+
+        header.style.boxShadow =
+            "0 4px 20px rgba(0,0,0,0.3)";
+
+    } else {
+
+        header.style.background =
+            "rgba(15,23,42,0.75)";
+
+        header.style.boxShadow = "none";
+    }
+
+});
+
+/* ==========================
+   YEAR AUTO UPDATE
+========================== */
+
+const footer = document.querySelector("footer p");
+
+if (footer) {
+
+    footer.innerHTML =
+        `© ${new Date().getFullYear()} Indrani Halder | Always a Learner`;
+}</script>
+
+</body>
+
+</html>
